@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.29
 ARG BUILD_OS=alpine:3.24
-ARG OPENSSL_VERSION=3.1.2
+ARG OPENSSL_VERSION=3.5.9
 
 FROM ${BUILD_OS} AS alpine
 ARG OPENSSL_VERSION
